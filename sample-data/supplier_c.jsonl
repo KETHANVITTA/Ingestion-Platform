@@ -1,0 +1,7 @@
+{"sku": "NOR-TL-221", "name": "Northwind Tool Bag 750", "brand": "Northwind", "category": "tools", "price": 570.01, "weight": 4.08, "tags": ["tools", "tool", "clearance"]}
+{"sku": "INI-TL-222", "name": "Initech Socket Set 750", "brand": "Initech", "category": "tools", "price": 599.27, "weight": 11.01, "tags": ["tools", "socket", "gift"]}
+{"sku": "NOR-EL-223", "name": "Northwind USB-C Hub 750", "brand": "Northwind", "category": "electronics", "price": 634.33, "weight": 11.37, "tags": ["electronics", "usb-c", "eco"]}
+{"sku": "BROKEN-1", "name": "this line is not valid json"
+{"sku": "STE-TL-224", "name": "Stellar Cordless Drill 500", "brand": "Stellar", "category": "tools", "price": 311.51, "weight": 9.22, "tags": ["tools", "cordless", "new"]}
+{"sku": "ACM-TL-225", "name": "Acme Cordless Drill 750", "brand": "Acme", "category": "tools", "price": 342.79, "weight": 2.03, "tags": ["tools", "cordless", "new"]}
+{"sku": "VAN-OD-226", "name": "Vandelay Water Bottle 2000", "brand": "Vandelay", "category": "outdoors", "price": 675.19, "weight": 5.44, "tags": ["outdoors", "water", "bestseller"]}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+node_modules/
+dist/
+.env
+sample-data/large.csv
+e2e/test-results/
+e2e/playwright-report/
+.coverage
+coverage.xml

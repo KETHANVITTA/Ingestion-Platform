@@ -1,0 +1,10 @@
+# Production-style override: run the images built and pushed by CI instead of building locally.
+#   IMAGE_PREFIX=ghcr.io/<owner>/<repo> TAG=<git sha> docker compose -f docker-compose.yml -f docker-compose.prod.yml pull
+#   IMAGE_PREFIX=... TAG=... docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --no-build
+services:
+  migrate:   { image: "${IMAGE_PREFIX}-backend:${TAG:-latest}" }
+  api:       { image: "${IMAGE_PREFIX}-backend:${TAG:-latest}" }
+  worker:    { image: "${IMAGE_PREFIX}-backend:${TAG:-latest}" }
+  scheduler: { image: "${IMAGE_PREFIX}-backend:${TAG:-latest}" }
+  frontend:  { image: "${IMAGE_PREFIX}-frontend:${TAG:-latest}" }
+  mock-api:  { image: "${IMAGE_PREFIX}-mock-api:${TAG:-latest}" }

@@ -1,0 +1,37 @@
+{
+  "name": "product",
+  "version": 1,
+  "description": "Canonical product record. Every source is mapped onto these fields. Normalised values are always: price in USD, weight in kg, dates in ISO 8601, strings trimmed.",
+  "currency_rates_to_usd": {
+    "USD": 1.0, "EUR": 1.08, "GBP": 1.27, "CAD": 0.74, "AUD": 0.66, "JPY": 0.0067, "INR": 0.012, "CHF": 1.13
+  },
+  "fields": [
+    {"name": "sku", "type": "string", "required": true, "normalize": ["trim", "upper"],
+     "pattern": "^[A-Z0-9][A-Z0-9._-]{2,39}$", "description": "Stock keeping unit (unique product code)", "search": {"keyword_boost": 8}},
+    {"name": "name", "type": "string", "required": true, "normalize": ["trim", "collapse_whitespace"],
+     "min_length": 2, "max_length": 200, "description": "Product name", "search": {"fulltext": true, "boost": 3, "sortable": true}},
+    {"name": "brand", "type": "string", "normalize": ["trim", "collapse_whitespace", "title"],
+     "max_length": 80, "description": "Brand / manufacturer", "search": {"facet": true, "fulltext": true, "boost": 2}},
+    {"name": "category", "type": "string", "normalize": ["trim", "collapse_whitespace", "lower"],
+     "max_length": 80, "description": "Product category", "search": {"facet": true}},
+    {"name": "description", "type": "string", "normalize": ["trim", "collapse_whitespace"],
+     "max_length": 2000, "description": "Free-text description", "search": {"fulltext": true}},
+    {"name": "price", "type": "money", "required": true, "min": 0, "max": 1000000,
+     "currency_field": "currency", "target_currency": "USD", "original_field": "price_original",
+     "description": "Unit price, always converted to USD", "search": {}},
+    {"name": "currency", "type": "currency_code", "description": "Currency the source reported the price in", "search": {"facet": true}},
+    {"name": "price_original", "type": "float", "computed": true, "description": "Price exactly as the source reported it", "search": {}},
+    {"name": "weight", "type": "quantity", "min": 0, "max": 100000,
+     "unit_field": "weight_unit", "target_unit": "kg", "default_unit": "kg",
+     "description": "Weight, always converted to kg", "search": {}},
+    {"name": "weight_unit", "type": "string", "normalize": ["trim", "lower"], "description": "Unit the source reported the weight in", "search": {}},
+    {"name": "in_stock", "type": "boolean", "description": "Whether the product is currently available", "search": {"facet": true}},
+    {"name": "stock_quantity", "type": "integer", "min": 0, "max": 10000000, "description": "Units on hand", "search": {}},
+    {"name": "rating", "type": "float", "min": 0, "max": 5, "description": "Average customer rating (0-5)", "search": {}},
+    {"name": "release_date", "type": "date", "min": "1950-01-01", "description": "Date first released (ISO 8601)", "search": {}},
+    {"name": "tags", "type": "list", "item_type": "string", "max_items": 20,
+     "normalize": ["trim", "lower"], "description": "Free-form tags", "search": {"facet": true}},
+    {"name": "url", "type": "url", "description": "Product page", "search": {"index": false}},
+    {"name": "supplier_email", "type": "email", "description": "Supplier contact", "search": {"index": false}}
+  ]
+}

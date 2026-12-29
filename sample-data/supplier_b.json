@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "ACM-OD-151",
+    "product": {
+      "title": "Acme Camping Lantern 750",
+      "brand": "Acme",
+      "category": "outdoors",
+      "summary": "Our ergonomic and rechargeable camping lantern from Acme, built for daily use."
+    },
+    "pricing": {
+      "amount": 63.73,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 11490,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 31
+    },
+    "meta": {
+      "released": "2021-10-09T00:00:00Z",
+      "rating": 2.6,
+      "labels": [
+        "outdoors",
+        "camping",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/ACM-OD-151"
+    },
+    "supplier": {
+      "email": "sales@acme.example.com"
+    }
+  },
+  {
+    "id": "INI-EL-152",
+    "product": {
+      "title": "Initech Bluetooth Speaker 300",
+      "brand": "Initech",
+      "category": "electronics",
+      "summary": "Our compact and ergonomic bluetooth speaker from Initech, built for daily use."
+    },
+    "pricing": {
+      "amount": 564.4,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 6810,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 262
+    },
+    "meta": {
+      "released": "2023-02-19T00:00:00Z",
+      "rating": 3.0,
+      "labels": [
+        "electronics",
+        "bluetooth",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/INI-EL-152"
+    },
+    "supplier": {
+      "email": "sales@initech.example.com"
+    }
+  },
+  {
+    "id": "INI-EL-153",
+    "product": {
+      "title": "Initech Monitor Stand 500",
+      "brand": "Initech",
+      "category": "electronics",
+      "summary": "Our lightweight and weatherproof monitor stand from Initech, built for daily use."
+    },
+    "pricing": {
+      "amount": 25.93,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3810,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 384
+    },
+    "meta": {
+      "released": "2023-06-13T00:00:00Z",
+      "rating": 4.2,
+      "labels": [
+        "electronics",
+        "monitor",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/INI-EL-153"
+    },
+    "supplier": {
+      "email": "sales@initech.example.com"
+    }
+  },
+  {
+    "id": "VAN-EL-154",
+    "product": {
+      "title": "Vandelay Bluetooth Speaker 150",
+      "brand": "Vandelay",
+      "category": "electronics",
+      "summary": "Our weatherproof and premium bluetooth speaker from Vandelay, built for daily use."
+    },
+    "pricing": {
+      "amount": 579.35,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 9690,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 579
+    },
+    "meta": {
+      "released": "2019-06-18T00:00:00Z",
+      "rating": 4.5,
+      "labels": [
+        "electronics",
+        "bluetooth",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/VAN-EL-154"
+    },
+    "supplier": {
+      "email": "sales@vandelay.example.com"
+    }
+  },
+  {
+    "id": "GLO-OD-155",
+    "product": {
+      "title": "Globex Water Bottle 3000",
+      "brand": "Globex",
+      "category": "outdoors",
+      "summary": "Our rechargeable and durable water bottle from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 717.3,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 9890,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 370
+    },
+    "meta": {
+      "released": "2024-02-27T00:00:00Z",
+      "rating": 2.8,
+      "labels": [
+        "outdoors",
+        "water",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-OD-155"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "HOO-OD-156",
+    "product": {
+      "title": "Hooli Trekking Poles 3000",
+      "brand": "Hooli",
+      "category": "outdoors",
+      "summary": "Our everyday and ergonomic trekking poles from Hooli, built for daily use."
+    },
+    "pricing": {
+      "amount": "n/a",
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 8800,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 251
+    },
+    "meta": {
+      "released": "2019-12-21T00:00:00Z",
+      "rating": 3.2,
+      "labels": [
+        "outdoors",
+        "trekking",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/HOO-OD-156"
+    },
+    "supplier": {
+      "email": "sales@hooli.example.com"
+    }
+  },
+  {
+    "id": "CON-OD-157",
+    "product": {
+      "title": "Contoso Trekking Poles 1000",
+      "brand": "Contoso",
+      "category": "outdoors",
+      "summary": "Our rechargeable and durable trekking poles from Contoso, built for daily use."
+    },
+    "pricing": {
+      "amount": 400.12,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3970,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 363
+    },
+    "meta": {
+      "released": "2021-11-24T00:00:00Z",
+      "rating": 3.7,
+      "labels": [
+        "outdoors",
+        "trekking",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/CON-OD-157"
+    },
+    "supplier": {
+      "email": "sales@contoso.example.com"
+    }
+  },
+  {
+    "id": "HOO-TL-158",
+    "product": {
+      "title": "Hooli Socket Set 3000",
+      "brand": "Hooli",
+      "category": "tools",
+      "summary": "Our durable and weatherproof socket set from Hooli, built for daily use."
+    },
+    "pricing": {
+      "amount": 804.63,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 1120,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 500
+    },
+    "meta": {
+      "released": "2025-03-24T00:00:00Z",
+      "rating": 4.3,
+      "labels": [
+        "tools",
+        "socket",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/HOO-TL-158"
+    },
+    "supplier": {
+      "email": "sales@hooli.example.com"
+    }
+  },
+  {
+    "id": "CON-OD-159",
+    "product": {
+      "title": "Contoso Dry Bag 100",
+      "brand": "Contoso",
+      "category": "outdoors",
+      "summary": "Our lightweight and compact dry bag from Contoso, built for daily use."
+    },
+    "pricing": {
+      "amount": 180.14,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 8330,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 595
+    },
+    "meta": {
+      "released": "2023-02-20T00:00:00Z",
+      "rating": 3.3,
+      "labels": [
+        "outdoors",
+        "dry",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/CON-OD-159"
+    },
+    "supplier": {
+      "email": "sales@contoso.example.com"
+    }
+  },
+  {
+    "id": null,
+    "product": {
+      "title": "Stellar Tool Bag 750",
+      "brand": "Stellar",
+      "category": "tools",
+      "summary": "Our everyday and compact tool bag from Stellar, built for daily use."
+    },
+    "pricing": {
+      "amount": 271.0,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 2840,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 323
+    },
+    "meta": {
+      "released": "2020-05-04T00:00:00Z",
+      "rating": 4.3,
+      "labels": [
+        "tools",
+        "tool",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/STE-TL-160"
+    },
+    "supplier": {
+      "email": "sales@stellar.example.com"
+    }
+  },
+  {
+    "id": "VAN-HM-161",
+    "product": {
+      "title": "Vandelay Coffee Grinder 2000",
+      "brand": "Vandelay",
+      "category": "home",
+      "summary": "Our weatherproof and rechargeable coffee grinder from Vandelay, built for daily use."
+    },
+    "pricing": {
+      "amount": 474.35,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 9150,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 102
+    },
+    "meta": {
+      "released": "2021-03-06T00:00:00Z",
+      "rating": 4.0,
+      "labels": [
+        "home",
+        "coffee",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/VAN-HM-161"
+    },
+    "supplier": {
+      "email": "sales@vandelay.example.com"
+    }
+  },
+  {
+    "id": "INI-HM-162",
+    "product": {
+      "title": "Initech Air Purifier 500",
+      "brand": "Initech",
+      "category": "home",
+      "summary": "Our durable and rechargeable air purifier from Initech, built for daily use."
+    },
+    "pricing": {
+      "amount": 426.17,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3360,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 566
+    },
+    "meta": {
+      "released": "2022-04-11T00:00:00Z",
+      "rating": 4.9,
+      "labels": [
+        "home",
+        "air",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/INI-HM-162"
+    },
+    "supplier": {
+      "email": "sales@initech.example.com"
+    }
+  },
+  {
+    "id": "ACM-OD-163",
+    "product": {
+      "title": "Acme Camping Lantern 500",
+      "brand": "Acme",
+      "category": "outdoors",
+      "summary": "Our everyday and ergonomic camping lantern from Acme, built for daily use."
+    },
+    "pricing": {
+      "amount": 363.27,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 2290,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 489
+    },
+    "meta": {
+      "released": "2020-04-12T00:00:00Z",
+      "rating": 2.6,
+      "labels": [
+        "outdoors",
+        "camping",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/ACM-OD-163"
+    },
+    "supplier": {
+      "email": "sales@acme.example.com"
+    }
+  },
+  {
+    "id": "GLO-OD-164",
+    "product": {
+      "title": "Globex Dry Bag 100",
+      "brand": "Globex",
+      "category": "outdoors",
+      "summary": "Our compact and lightweight dry bag from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 653.4,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 11390,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 254
+    },
+    "meta": {
+      "released": "2020-04-30T00:00:00Z",
+      "rating": 2.7,
+      "labels": [
+        "outdoors",
+        "dry",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-OD-164"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "VAN-OD-165",
+    "product": {
+      "title": "Vandelay Sleeping Pad 3000",
+      "brand": "Vandelay",
+      "category": "outdoors",
+      "summary": "Our premium and ergonomic sleeping pad from Vandelay, built for daily use."
+    },
+    "pricing": {
+      "amount": 772.02,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3640,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 439
+    },
+    "meta": {
+      "released": "2022-06-04T00:00:00Z",
+      "rating": 7,
+      "labels": [
+        "outdoors",
+        "sleeping",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/VAN-OD-165"
+    },
+    "supplier": {
+      "email": "sales@vandelay.example.com"
+    }
+  },
+  {
+    "id": "GLO-EL-166",
+    "product": {
+      "title": "Globex Bluetooth Speaker 300",
+      "brand": "Globex",
+      "category": "electronics",
+      "summary": "Our ergonomic and compact bluetooth speaker from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 547.29,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 1970,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 76
+    },
+    "meta": {
+      "released": "2020-10-03T00:00:00Z",
+      "rating": 2.9,
+      "labels": [
+        "electronics",
+        "bluetooth",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-EL-166"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "CON-OD-167",
+    "product": {
+      "title": "Contoso Dry Bag 500",
+      "brand": "Contoso",
+      "category": "outdoors",
+      "summary": "Our durable and lightweight dry bag from Contoso, built for daily use."
+    },
+    "pricing": {
+      "amount": 250.76,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3460,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 72
+    },
+    "meta": {
+      "released": "2021-08-14T00:00:00Z",
+      "rating": 4.6,
+      "labels": [
+        "outdoors",
+        "dry",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/CON-OD-167"
+    },
+    "supplier": {
+      "email": "sales@contoso.example.com"
+    }
+  },
+  {
+    "id": "GLO-HM-168",
+    "product": {
+      "title": "Globex Electric Kettle 3000",
+      "brand": "Globex",
+      "category": "home",
+      "summary": "Our ergonomic and rechargeable electric kettle from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 134.31,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3260,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 61
+    },
+    "meta": {
+      "released": "2020-11-10T00:00:00Z",
+      "rating": 2.9,
+      "labels": [
+        "home",
+        "electric",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-HM-168"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "GLO-TL-169",
+    "product": {
+      "title": "Globex Tool Bag 2000",
+      "brand": "Globex",
+      "category": "tools",
+      "summary": "Our weatherproof and rechargeable tool bag from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 351.37,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3340,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 448
+    },
+    "meta": {
+      "released": "2019-11-26T00:00:00Z",
+      "rating": 3.8,
+      "labels": [
+        "tools",
+        "tool",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-TL-169"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "STE-EL-170",
+    "product": {
+      "title": "Stellar Webcam HD 500",
+      "brand": "Stellar",
+      "category": "electronics",
+      "summary": "Our durable and everyday webcam hd from Stellar, built for daily use."
+    },
+    "pricing": {
+      "amount": 199.66,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 8119,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 21
+    },
+    "meta": {
+      "released": "2022-01-08T00:00:00Z",
+      "rating": 4.7,
+      "labels": [
+        "electronics",
+        "webcam",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/STE-EL-170"
+    },
+    "supplier": {
+      "email": "sales@stellar.example.com"
+    }
+  },
+  {
+    "id": "INI-EL-171",
+    "product": {
+      "title": "Initech Monitor Stand 2000",
+      "brand": "Initech",
+      "category": "electronics",
+      "summary": "Our everyday and compact monitor stand from Initech, built for daily use."
+    },
+    "pricing": {
+      "amount": 148.97,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 7070,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 503
+    },
+    "meta": {
+      "released": "2020-01-09T00:00:00Z",
+      "rating": 4.1,
+      "labels": [
+        "electronics",
+        "monitor",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/INI-EL-171"
+    },
+    "supplier": {
+      "email": "sales@initech.example.com"
+    }
+  },
+  {
+    "id": "INI-EL-172",
+    "product": {
+      "title": "Initech Monitor Stand 750",
+      "brand": "Initech",
+      "category": "electronics",
+      "summary": "Our premium and rechargeable monitor stand from Initech, built for daily use."
+    },
+    "pricing": {
+      "amount": 400.65,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 7980,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 563
+    },
+    "meta": {
+      "released": "2019-05-31T00:00:00Z",
+      "rating": 3.5,
+      "labels": [
+        "electronics",
+        "monitor",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/INI-EL-172"
+    },
+    "supplier": {
+      "email": "sales@initech.example.com"
+    }
+  },
+  {
+    "id": "HOO-EL-173",
+    "product": {
+      "title": "Hooli USB-C Hub 750",
+      "brand": "Hooli",
+      "category": "electronics",
+      "summary": "Our lightweight and premium usb-c hub from Hooli, built for daily use."
+    },
+    "pricing": {
+      "amount": 330.17,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 6220,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 555
+    },
+    "meta": {
+      "released": "2024-03-07T00:00:00Z",
+      "rating": 5.0,
+      "labels": [
+        "electronics",
+        "usb-c",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/HOO-EL-173"
+    },
+    "supplier": {
+      "email": "sales@hooli.example.com"
+    }
+  },
+  {
+    "id": "STE-EL-174",
+    "product": {
+      "title": "Stellar Mechanical Keyboard 2000",
+      "brand": "Stellar",
+      "category": "electronics",
+      "summary": "Our everyday and premium mechanical keyboard from Stellar, built for daily use."
+    },
+    "pricing": {
+      "amount": 47.43,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3280,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 294
+    },
+    "meta": {
+      "released": "2023-11-30T00:00:00Z",
+      "rating": 2.8,
+      "labels": [
+        "electronics",
+        "mechanical",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/STE-EL-174"
+    },
+    "supplier": {
+      "email": "sales@stellar.example.com"
+    }
+  },
+  {
+    "id": "ACM-TL-175",
+    "product": {
+      "title": "Acme Socket Set 3000",
+      "brand": "Acme",
+      "category": "tools",
+      "summary": "Our premium and durable socket set from Acme, built for daily use."
+    },
+    "pricing": {
+      "amount": 194.66,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 10110,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 120
+    },
+    "meta": {
+      "released": "2020-09-22T00:00:00Z",
+      "rating": 2.8,
+      "labels": [
+        "tools",
+        "socket",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/ACM-TL-175"
+    },
+    "supplier": {
+      "email": "sales@acme.example.com"
+    }
+  },
+  {
+    "id": "HOO-TL-176",
+    "product": {
+      "title": "Hooli Socket Set 1000",
+      "brand": "Hooli",
+      "category": "tools",
+      "summary": "Our everyday and ergonomic socket set from Hooli, built for daily use."
+    },
+    "pricing": {
+      "amount": 207.84,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 6660,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 520
+    },
+    "meta": {
+      "released": "2020-07-13T00:00:00Z",
+      "rating": 3.5,
+      "labels": [
+        "tools",
+        "socket",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/HOO-TL-176"
+    },
+    "supplier": {
+      "email": "sales@hooli.example.com"
+    }
+  },
+  {
+    "id": "STE-TL-177",
+    "product": {
+      "title": "Stellar Tool Bag 3000",
+      "brand": "Stellar",
+      "category": "tools",
+      "summary": "Our weatherproof and premium tool bag from Stellar, built for daily use."
+    },
+    "pricing": {
+      "amount": 7.53,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 8740,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 593
+    },
+    "meta": {
+      "released": "2024-06-28T00:00:00Z",
+      "rating": 4.6,
+      "labels": [
+        "tools",
+        "tool",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/STE-TL-177"
+    },
+    "supplier": {
+      "email": "sales@stellar.example.com"
+    }
+  },
+  {
+    "id": "CON-OD-178",
+    "product": {
+      "title": "Contoso Sleeping Pad 750",
+      "brand": "Contoso",
+      "category": "outdoors",
+      "summary": "Our rechargeable and weatherproof sleeping pad from Contoso, built for daily use."
+    },
+    "pricing": {
+      "amount": 616.23,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 4590,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 193
+    },
+    "meta": {
+      "released": "2021-09-05T00:00:00Z",
+      "rating": 4.8,
+      "labels": [
+        "outdoors",
+        "sleeping",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/CON-OD-178"
+    },
+    "supplier": {
+      "email": "sales@contoso.example.com"
+    }
+  },
+  {
+    "id": "NOR-OD-179",
+    "product": {
+      "title": "Northwind Trekking Poles 100",
+      "brand": "Northwind",
+      "category": "outdoors",
+      "summary": "Our rechargeable and everyday trekking poles from Northwind, built for daily use."
+    },
+    "pricing": {
+      "amount": 413.44,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 10970,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 155
+    },
+    "meta": {
+      "released": "2024-07-21T00:00:00Z",
+      "rating": 3.5,
+      "labels": [
+        "outdoors",
+        "trekking",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/NOR-OD-179"
+    },
+    "supplier": {
+      "email": "sales@northwind.example.com"
+    }
+  },
+  {
+    "id": "STE-HM-180",
+    "product": {
+      "title": "Stellar Storage Bin 150",
+      "brand": "Stellar",
+      "category": "home",
+      "summary": "Our everyday and durable storage bin from Stellar, built for daily use."
+    },
+    "pricing": {
+      "amount": 433.97,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 5540,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 419
+    },
+    "meta": {
+      "released": "2020-09-24T00:00:00Z",
+      "rating": 4.3,
+      "labels": [
+        "home",
+        "storage",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/STE-HM-180"
+    },
+    "supplier": {
+      "email": "sales@stellar.example.com"
+    }
+  },
+  {
+    "id": "STE-OD-181",
+    "product": {
+      "title": "Stellar Water Bottle 1000",
+      "brand": "Stellar",
+      "category": "outdoors",
+      "summary": "Our lightweight and premium water bottle from Stellar, built for daily use."
+    },
+    "pricing": {
+      "amount": 273.49,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 8119,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 324
+    },
+    "meta": {
+      "released": "2024-06-21T00:00:00Z",
+      "rating": 3.8,
+      "labels": [
+        "outdoors",
+        "water",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/STE-OD-181"
+    },
+    "supplier": {
+      "email": "sales@stellar.example.com"
+    }
+  },
+  {
+    "id": "GLO-TL-182",
+    "product": {
+      "title": "Globex Torque Wrench 1000",
+      "brand": "Globex",
+      "category": "tools",
+      "summary": "Our lightweight and premium torque wrench from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 544.58,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 10480,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 306
+    },
+    "meta": {
+      "released": "2019-04-29T00:00:00Z",
+      "rating": 3.6,
+      "labels": [
+        "tools",
+        "torque",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-TL-182"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "HOO-TL-183",
+    "product": {
+      "title": "Hooli Cordless Drill 750",
+      "brand": "Hooli",
+      "category": "tools",
+      "summary": "Our rechargeable and ergonomic cordless drill from Hooli, built for daily use."
+    },
+    "pricing": {
+      "amount": 128.84,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 6420,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 184
+    },
+    "meta": {
+      "released": "2020-11-27T00:00:00Z",
+      "rating": 3.9,
+      "labels": [
+        "tools",
+        "cordless",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/HOO-TL-183"
+    },
+    "supplier": {
+      "email": "sales@hooli.example.com"
+    }
+  },
+  {
+    "id": "NOR-EL-184",
+    "product": {
+      "title": "Northwind Bluetooth Speaker 300",
+      "brand": "Northwind",
+      "category": "electronics",
+      "summary": "Our everyday and weatherproof bluetooth speaker from Northwind, built for daily use."
+    },
+    "pricing": {
+      "amount": 125.81,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 5590,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 261
+    },
+    "meta": {
+      "released": "2019-02-08T00:00:00Z",
+      "rating": 3.1,
+      "labels": [
+        "electronics",
+        "bluetooth",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/NOR-EL-184"
+    },
+    "supplier": {
+      "email": "sales@northwind.example.com"
+    }
+  },
+  {
+    "id": "INI-TL-185",
+    "product": {
+      "title": "Initech Socket Set 150",
+      "brand": "Initech",
+      "category": "tools",
+      "summary": "Our everyday and compact socket set from Initech, built for daily use."
+    },
+    "pricing": {
+      "amount": 839.02,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3660,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 256
+    },
+    "meta": {
+      "released": "2024-02-15T00:00:00Z",
+      "rating": 4.9,
+      "labels": [
+        "tools",
+        "socket",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/INI-TL-185"
+    },
+    "supplier": {
+      "email": "sales@initech.example.com"
+    }
+  },
+  {
+    "id": "CON-HM-186",
+    "product": {
+      "title": "Contoso Electric Kettle 150",
+      "brand": "Contoso",
+      "category": "home",
+      "summary": "Our ergonomic and everyday electric kettle from Contoso, built for daily use."
+    },
+    "pricing": {
+      "amount": 484.25,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 6940,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 302
+    },
+    "meta": {
+      "released": "2019-03-31T00:00:00Z",
+      "rating": 5.0,
+      "labels": [
+        "home",
+        "electric",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/CON-HM-186"
+    },
+    "supplier": {
+      "email": "sales@contoso.example.com"
+    }
+  },
+  {
+    "id": "ACM-TL-187",
+    "product": {
+      "title": "Acme Cordless Drill 2000",
+      "brand": "Acme",
+      "category": "tools",
+      "summary": "Our weatherproof and premium cordless drill from Acme, built for daily use."
+    },
+    "pricing": {
+      "amount": 646.31,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 7320,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 194
+    },
+    "meta": {
+      "released": "2021-10-23T00:00:00Z",
+      "rating": 3.4,
+      "labels": [
+        "tools",
+        "cordless",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/ACM-TL-187"
+    },
+    "supplier": {
+      "email": "sales@acme.example.com"
+    }
+  },
+  {
+    "id": "ACM-EL-188",
+    "product": {
+      "title": "Acme Noise Cancelling Headphones 500",
+      "brand": "Acme",
+      "category": "electronics",
+      "summary": "Our everyday and durable noise cancelling headphones from Acme, built for daily use."
+    },
+    "pricing": {
+      "amount": 473.01,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 8820,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 302
+    },
+    "meta": {
+      "released": "2022-08-31T00:00:00Z",
+      "rating": 2.7,
+      "labels": [
+        "electronics",
+        "noise",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/ACM-EL-188"
+    },
+    "supplier": {
+      "email": "sales@acme.example.com"
+    }
+  },
+  {
+    "id": "INI-HM-189",
+    "product": {
+      "title": "Initech Coffee Grinder 3000",
+      "brand": "Initech",
+      "category": "home",
+      "summary": "Our rechargeable and weatherproof coffee grinder from Initech, built for daily use."
+    },
+    "pricing": {
+      "amount": 423.37,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3340,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 493
+    },
+    "meta": {
+      "released": "2022-04-23T00:00:00Z",
+      "rating": 2.9,
+      "labels": [
+        "home",
+        "coffee",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/INI-HM-189"
+    },
+    "supplier": {
+      "email": "sales@initech.example.com"
+    }
+  },
+  {
+    "id": "GLO-EL-190",
+    "product": {
+      "title": "Globex Webcam HD 200",
+      "brand": "Globex",
+      "category": "electronics",
+      "summary": "Our ergonomic and premium webcam hd from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 549.84,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 8130,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 570
+    },
+    "meta": {
+      "released": "2023-02-07T00:00:00Z",
+      "rating": 3.5,
+      "labels": [
+        "electronics",
+        "webcam",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-EL-190"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "HOO-OD-191",
+    "product": {
+      "title": "Hooli Camping Lantern 3000",
+      "brand": "Hooli",
+      "category": "outdoors",
+      "summary": "Our lightweight and ergonomic camping lantern from Hooli, built for daily use."
+    },
+    "pricing": {
+      "amount": 325.36,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 9010,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 390
+    },
+    "meta": {
+      "released": "2023-03-02T00:00:00Z",
+      "rating": 3.2,
+      "labels": [
+        "outdoors",
+        "camping",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/HOO-OD-191"
+    },
+    "supplier": {
+      "email": "sales@hooli.example.com"
+    }
+  },
+  {
+    "id": "ACM-HM-192",
+    "product": {
+      "title": "Acme Electric Kettle 3000",
+      "brand": "Acme",
+      "category": "home",
+      "summary": "Our rechargeable and weatherproof electric kettle from Acme, built for daily use."
+    },
+    "pricing": {
+      "amount": 184.98,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 850,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 309
+    },
+    "meta": {
+      "released": "2023-07-31T00:00:00Z",
+      "rating": 4.6,
+      "labels": [
+        "home",
+        "electric",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/ACM-HM-192"
+    },
+    "supplier": {
+      "email": "sales@acme.example.com"
+    }
+  },
+  {
+    "id": "ACM-HM-193",
+    "product": {
+      "title": "Acme Desk Lamp 500",
+      "brand": "Acme",
+      "category": "home",
+      "summary": "Our everyday and durable desk lamp from Acme, built for daily use."
+    },
+    "pricing": {
+      "amount": 84.19,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 10660,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 464
+    },
+    "meta": {
+      "released": "2023-02-28T00:00:00Z",
+      "rating": 2.8,
+      "labels": [
+        "home",
+        "desk",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/ACM-HM-193"
+    },
+    "supplier": {
+      "email": "sales@acme.example.com"
+    }
+  },
+  {
+    "id": "INI-OD-194",
+    "product": {
+      "title": "Initech Sleeping Pad 1000",
+      "brand": "Initech",
+      "category": "outdoors",
+      "summary": "Our lightweight and premium sleeping pad from Initech, built for daily use."
+    },
+    "pricing": {
+      "amount": 398.61,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 4960,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 33
+    },
+    "meta": {
+      "released": "2023-02-26T00:00:00Z",
+      "rating": 4.9,
+      "labels": [
+        "outdoors",
+        "sleeping",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/INI-OD-194"
+    },
+    "supplier": {
+      "email": "sales@initech.example.com"
+    }
+  },
+  {
+    "id": "VAN-OD-195",
+    "product": {
+      "title": "Vandelay Dry Bag 750",
+      "brand": "Vandelay",
+      "category": "outdoors",
+      "summary": "Our lightweight and rechargeable dry bag from Vandelay, built for daily use."
+    },
+    "pricing": {
+      "amount": 315.98,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 10830,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 62
+    },
+    "meta": {
+      "released": "2023-06-19T00:00:00Z",
+      "rating": 4.1,
+      "labels": [
+        "outdoors",
+        "dry",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/VAN-OD-195"
+    },
+    "supplier": {
+      "email": "sales@vandelay.example.com"
+    }
+  },
+  {
+    "id": "CON-HM-196",
+    "product": {
+      "title": "Contoso Desk Lamp 150",
+      "brand": "Contoso",
+      "category": "home",
+      "summary": "Our ergonomic and rechargeable desk lamp from Contoso, built for daily use."
+    },
+    "pricing": {
+      "amount": 525.13,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 11660,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 341
+    },
+    "meta": {
+      "released": "2021-09-24T00:00:00Z",
+      "rating": 2.6,
+      "labels": [
+        "home",
+        "desk",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/CON-HM-196"
+    },
+    "supplier": {
+      "email": "sales@contoso.example.com"
+    }
+  },
+  {
+    "id": "VAN-HM-197",
+    "product": {
+      "title": "Vandelay Desk Lamp 300",
+      "brand": "Vandelay",
+      "category": "home",
+      "summary": "Our ergonomic and compact desk lamp from Vandelay, built for daily use."
+    },
+    "pricing": {
+      "amount": 636.79,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 9480,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 283
+    },
+    "meta": {
+      "released": "2020-08-15T00:00:00Z",
+      "rating": 4.0,
+      "labels": [
+        "home",
+        "desk",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/VAN-HM-197"
+    },
+    "supplier": {
+      "email": "sales@vandelay.example.com"
+    }
+  },
+  {
+    "id": "GLO-TL-198",
+    "product": {
+      "title": "Globex Torque Wrench 100",
+      "brand": "Globex",
+      "category": "tools",
+      "summary": "Our compact and durable torque wrench from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 315.2,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 9480,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 16
+    },
+    "meta": {
+      "released": "2020-12-14T00:00:00Z",
+      "rating": 4.0,
+      "labels": [
+        "tools",
+        "torque",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-TL-198"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "NOR-EL-199",
+    "product": {
+      "title": "Northwind Mechanical Keyboard 3000",
+      "brand": "Northwind",
+      "category": "electronics",
+      "summary": "Our lightweight and rechargeable mechanical keyboard from Northwind, built for daily use."
+    },
+    "pricing": {
+      "amount": 59.88,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 5430,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 111
+    },
+    "meta": {
+      "released": "2024-01-26T00:00:00Z",
+      "rating": 3.4,
+      "labels": [
+        "electronics",
+        "mechanical",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/NOR-EL-199"
+    },
+    "supplier": {
+      "email": "sales@northwind.example.com"
+    }
+  },
+  {
+    "id": "ACM-HM-200",
+    "product": {
+      "title": "Acme Storage Bin 3000",
+      "brand": "Acme",
+      "category": "home",
+      "summary": "Our weatherproof and ergonomic storage bin from Acme, built for daily use."
+    },
+    "pricing": {
+      "amount": 525.91,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 470,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 411
+    },
+    "meta": {
+      "released": "2023-10-13T00:00:00Z",
+      "rating": 5.0,
+      "labels": [
+        "home",
+        "storage",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/ACM-HM-200"
+    },
+    "supplier": {
+      "email": "sales@acme.example.com"
+    }
+  },
+  {
+    "id": "GLO-OD-201",
+    "product": {
+      "title": "Globex Dry Bag 150",
+      "brand": "Globex",
+      "category": "outdoors",
+      "summary": "Our rechargeable and weatherproof dry bag from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 123.49,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 1600,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 599
+    },
+    "meta": {
+      "released": "2025-02-24T00:00:00Z",
+      "rating": 4.1,
+      "labels": [
+        "outdoors",
+        "dry",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-OD-201"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "HOO-OD-202",
+    "product": {
+      "title": "Hooli Sleeping Pad 2000",
+      "brand": "Hooli",
+      "category": "outdoors",
+      "summary": "Our premium and durable sleeping pad from Hooli, built for daily use."
+    },
+    "pricing": {
+      "amount": 673.76,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 1460,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 564
+    },
+    "meta": {
+      "released": "2021-05-30T00:00:00Z",
+      "rating": 4.1,
+      "labels": [
+        "outdoors",
+        "sleeping",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/HOO-OD-202"
+    },
+    "supplier": {
+      "email": "sales@hooli.example.com"
+    }
+  },
+  {
+    "id": "NOR-OD-203",
+    "product": {
+      "title": "Northwind Trekking Poles 750",
+      "brand": "Northwind",
+      "category": "outdoors",
+      "summary": "Our everyday and ergonomic trekking poles from Northwind, built for daily use."
+    },
+    "pricing": {
+      "amount": 345.69,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 1230,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 261
+    },
+    "meta": {
+      "released": "2023-03-14T00:00:00Z",
+      "rating": 3.6,
+      "labels": [
+        "outdoors",
+        "trekking",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/NOR-OD-203"
+    },
+    "supplier": {
+      "email": "sales@northwind.example.com"
+    }
+  },
+  {
+    "id": "GLO-OD-204",
+    "product": {
+      "title": "Globex Camping Lantern 150",
+      "brand": "Globex",
+      "category": "outdoors",
+      "summary": "Our lightweight and ergonomic camping lantern from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 89.6,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 8890,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 569
+    },
+    "meta": {
+      "released": "2019-09-03T00:00:00Z",
+      "rating": 4.5,
+      "labels": [
+        "outdoors",
+        "camping",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-OD-204"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "NOR-TL-205",
+    "product": {
+      "title": "Northwind Cordless Drill 750",
+      "brand": "Northwind",
+      "category": "tools",
+      "summary": "Our premium and everyday cordless drill from Northwind, built for daily use."
+    },
+    "pricing": {
+      "amount": 787.98,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 710,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 319
+    },
+    "meta": {
+      "released": "2022-12-11T00:00:00Z",
+      "rating": 3.2,
+      "labels": [
+        "tools",
+        "cordless",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/NOR-TL-205"
+    },
+    "supplier": {
+      "email": "sales@northwind.example.com"
+    }
+  },
+  {
+    "id": "CON-HM-206",
+    "product": {
+      "title": "Contoso Coffee Grinder 300",
+      "brand": "Contoso",
+      "category": "home",
+      "summary": "Our lightweight and compact coffee grinder from Contoso, built for daily use."
+    },
+    "pricing": {
+      "amount": 737.4,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 4470,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 587
+    },
+    "meta": {
+      "released": "2021-07-15T00:00:00Z",
+      "rating": 4.4,
+      "labels": [
+        "home",
+        "coffee",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/CON-HM-206"
+    },
+    "supplier": {
+      "email": "sales@contoso.example.com"
+    }
+  },
+  {
+    "id": "HOO-EL-207",
+    "product": {
+      "title": "Hooli Bluetooth Speaker 100",
+      "brand": "Hooli",
+      "category": "electronics",
+      "summary": "Our compact and everyday bluetooth speaker from Hooli, built for daily use."
+    },
+    "pricing": {
+      "amount": 605.12,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3780,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 6
+    },
+    "meta": {
+      "released": "2021-01-13T00:00:00Z",
+      "rating": 3.3,
+      "labels": [
+        "electronics",
+        "bluetooth",
+        "bestseller"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/HOO-EL-207"
+    },
+    "supplier": {
+      "email": "sales@hooli.example.com"
+    }
+  },
+  {
+    "id": "INI-OD-208",
+    "product": {
+      "title": "Initech Camping Lantern 100",
+      "brand": "Initech",
+      "category": "outdoors",
+      "summary": "Our lightweight and rechargeable camping lantern from Initech, built for daily use."
+    },
+    "pricing": {
+      "amount": 435.36,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 4580,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 161
+    },
+    "meta": {
+      "released": "2023-02-24T00:00:00Z",
+      "rating": 3.6,
+      "labels": [
+        "outdoors",
+        "camping",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/INI-OD-208"
+    },
+    "supplier": {
+      "email": "sales@initech.example.com"
+    }
+  },
+  {
+    "id": "GLO-TL-209",
+    "product": {
+      "title": "Globex Socket Set 100",
+      "brand": "Globex",
+      "category": "tools",
+      "summary": "Our compact and lightweight socket set from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 616.68,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 690,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 453
+    },
+    "meta": {
+      "released": "2023-10-03T00:00:00Z",
+      "rating": 2.7,
+      "labels": [
+        "tools",
+        "socket",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-TL-209"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "HOO-OD-210",
+    "product": {
+      "title": "Hooli Dry Bag 300",
+      "brand": "Hooli",
+      "category": "outdoors",
+      "summary": "Our lightweight and compact dry bag from Hooli, built for daily use."
+    },
+    "pricing": {
+      "amount": 369.17,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 3470,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 498
+    },
+    "meta": {
+      "released": "2024-11-28T00:00:00Z",
+      "rating": 4.2,
+      "labels": [
+        "outdoors",
+        "dry",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/HOO-OD-210"
+    },
+    "supplier": {
+      "email": "sales@hooli.example.com"
+    }
+  },
+  {
+    "id": "NOR-EL-211",
+    "product": {
+      "title": "Northwind Mechanical Keyboard 100",
+      "brand": "Northwind",
+      "category": "electronics",
+      "summary": "Our durable and lightweight mechanical keyboard from Northwind, built for daily use."
+    },
+    "pricing": {
+      "amount": 251.15,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 2610,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 261
+    },
+    "meta": {
+      "released": "2022-03-31T00:00:00Z",
+      "rating": 2.8,
+      "labels": [
+        "electronics",
+        "mechanical",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/NOR-EL-211"
+    },
+    "supplier": {
+      "email": "sales@northwind.example.com"
+    }
+  },
+  {
+    "id": "CON-EL-212",
+    "product": {
+      "title": "Contoso Wireless Mouse 1000",
+      "brand": "Contoso",
+      "category": "electronics",
+      "summary": "Our compact and lightweight wireless mouse from Contoso, built for daily use."
+    },
+    "pricing": {
+      "amount": 318.44,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 8470,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 362
+    },
+    "meta": {
+      "released": "2019-10-23T00:00:00Z",
+      "rating": 3.8,
+      "labels": [
+        "electronics",
+        "wireless",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/CON-EL-212"
+    },
+    "supplier": {
+      "email": "sales@contoso.example.com"
+    }
+  },
+  {
+    "id": "ACM-EL-213",
+    "product": {
+      "title": "Acme Webcam HD 2000",
+      "brand": "Acme",
+      "category": "electronics",
+      "summary": "Our lightweight and premium webcam hd from Acme, built for daily use."
+    },
+    "pricing": {
+      "amount": 258.26,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 5210,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 427
+    },
+    "meta": {
+      "released": "2022-03-31T00:00:00Z",
+      "rating": 3.5,
+      "labels": [
+        "electronics",
+        "webcam",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/ACM-EL-213"
+    },
+    "supplier": {
+      "email": "sales@acme.example.com"
+    }
+  },
+  {
+    "id": "STE-OD-214",
+    "product": {
+      "title": "Stellar Camping Lantern 200",
+      "brand": "Stellar",
+      "category": "outdoors",
+      "summary": "Our everyday and premium camping lantern from Stellar, built for daily use."
+    },
+    "pricing": {
+      "amount": 575.19,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 4410,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 108
+    },
+    "meta": {
+      "released": "2021-09-23T00:00:00Z",
+      "rating": 3.6,
+      "labels": [
+        "outdoors",
+        "camping",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/STE-OD-214"
+    },
+    "supplier": {
+      "email": "sales@stellar.example.com"
+    }
+  },
+  {
+    "id": "GLO-OD-215",
+    "product": {
+      "title": "Globex Sleeping Pad 1000",
+      "brand": "Globex",
+      "category": "outdoors",
+      "summary": "Our weatherproof and rechargeable sleeping pad from Globex, built for daily use."
+    },
+    "pricing": {
+      "amount": 278.05,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 4059,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 522
+    },
+    "meta": {
+      "released": "2020-04-12T00:00:00Z",
+      "rating": 2.9,
+      "labels": [
+        "outdoors",
+        "sleeping",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/GLO-OD-215"
+    },
+    "supplier": {
+      "email": "sales@globex.example.com"
+    }
+  },
+  {
+    "id": "STE-HM-216",
+    "product": {
+      "title": "Stellar Air Purifier 200",
+      "brand": "Stellar",
+      "category": "home",
+      "summary": "Our ergonomic and durable air purifier from Stellar, built for daily use."
+    },
+    "pricing": {
+      "amount": 127.27,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 2450,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 77
+    },
+    "meta": {
+      "released": "2020-12-26T00:00:00Z",
+      "rating": 4.0,
+      "labels": [
+        "home",
+        "air",
+        "eco"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/STE-HM-216"
+    },
+    "supplier": {
+      "email": "sales@stellar.example.com"
+    }
+  },
+  {
+    "id": "CON-TL-217",
+    "product": {
+      "title": "Contoso Torque Wrench 150",
+      "brand": "Contoso",
+      "category": "tools",
+      "summary": "Our everyday and ergonomic torque wrench from Contoso, built for daily use."
+    },
+    "pricing": {
+      "amount": 551.08,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 9580,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 360
+    },
+    "meta": {
+      "released": "2024-09-09T00:00:00Z",
+      "rating": 4.0,
+      "labels": [
+        "tools",
+        "torque",
+        "new"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/CON-TL-217"
+    },
+    "supplier": {
+      "email": "sales@contoso.example.com"
+    }
+  },
+  {
+    "id": "CON-TL-218",
+    "product": {
+      "title": "Contoso Tool Bag 100",
+      "brand": "Contoso",
+      "category": "tools",
+      "summary": "Our durable and compact tool bag from Contoso, built for daily use."
+    },
+    "pricing": {
+      "amount": 707.63,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 1010,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 92
+    },
+    "meta": {
+      "released": "2025-08-30T00:00:00Z",
+      "rating": 4.7,
+      "labels": [
+        "tools",
+        "tool",
+        "gift"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/CON-TL-218"
+    },
+    "supplier": {
+      "email": "sales@contoso.example.com"
+    }
+  },
+  {
+    "id": "ACM-OD-219",
+    "product": {
+      "title": "Acme Dry Bag 2000",
+      "brand": "Acme",
+      "category": "outdoors",
+      "summary": "Our ergonomic and compact dry bag from Acme, built for daily use."
+    },
+    "pricing": {
+      "amount": 488.0,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 6070,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 461
+    },
+    "meta": {
+      "released": "2020-02-28T00:00:00Z",
+      "rating": 4.9,
+      "labels": [
+        "outdoors",
+        "dry",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/ACM-OD-219"
+    },
+    "supplier": {
+      "email": "sales@acme.example.com"
+    }
+  },
+  {
+    "id": "INI-EL-220",
+    "product": {
+      "title": "Initech Bluetooth Speaker 100",
+      "brand": "Initech",
+      "category": "electronics",
+      "summary": "Our ergonomic and rechargeable bluetooth speaker from Initech, built for daily use."
+    },
+    "pricing": {
+      "amount": 372.18,
+      "currency": "EUR"
+    },
+    "dimensions": {
+      "weight": 5330,
+      "unit": "g"
+    },
+    "availability": {
+      "in_stock": true,
+      "qty": 162
+    },
+    "meta": {
+      "released": "2023-01-30T00:00:00Z",
+      "rating": 3.8,
+      "labels": [
+        "electronics",
+        "bluetooth",
+        "clearance"
+      ]
+    },
+    "links": {
+      "web": "https://b2b.example.com/items/INI-EL-220"
+    },
+    "supplier": {
+      "email": "sales@initech.example.com"
+    }
+  }
+]

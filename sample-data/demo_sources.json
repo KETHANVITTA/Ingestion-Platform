@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Supplier A (CSV)",
+    "kind": "file",
+    "description": "US-formatted CSV: $ prices, pounds, MM/DD/YYYY dates. Skips duplicates.",
+    "duplicate_policy": "skip",
+    "dedupe": {
+      "exact_keys": ["sku"],
+      "fuzzy": {"fields": ["name"], "threshold": 90, "block_on": ["brand"]}
+    },
+    "mapping_rules": [
+      {"target_field": "sku", "source_path": "Item Code"},
+      {"target_field": "name", "source_path": "Title"},
+      {"target_field": "brand", "source_path": "Maker"},
+      {"target_field": "category", "source_path": "Category"},
+      {"target_field": "description", "source_path": "Description"},
+      {"target_field": "price", "source_path": "Price"},
+      {"target_field": "currency", "source_path": "Ccy"},
+      {"target_field": "weight", "source_path": "Weight"},
+      {"target_field": "weight_unit", "source_path": "Weight Unit"},
+      {"target_field": "in_stock", "source_path": "In Stock"},
+      {"target_field": "stock_quantity", "source_path": "Qty"},
+      {"target_field": "rating", "source_path": "Rating"},
+      {"target_field": "release_date", "source_path": "Released"},
+      {"target_field": "tags", "source_path": "Tags"},
+      {"target_field": "url", "source_path": "URL"},
+      {"target_field": "supplier_email", "source_path": "Contact"}
+    ]
+  },
+  {
+    "name": "Supplier B (JSON)",
+    "kind": "file",
+    "description": "Nested JSON, EUR prices, weights in grams. Fresher data: merges into existing records.",
+    "duplicate_policy": "merge",
+    "dedupe": {
+      "exact_keys": ["sku"],
+      "fuzzy": {"fields": ["name"], "threshold": 90, "block_on": ["brand"]},
+      "merge_prefer": "incoming"
+    },
+    "mapping_rules": [
+      {"target_field": "sku", "source_path": "id"},
+      {"target_field": "name", "source_path": "product.title"},
+      {"target_field": "brand", "source_path": "product.brand"},
+      {"target_field": "category", "source_path": "product.category"},
+      {"target_field": "description", "source_path": "product.summary"},
+      {"target_field": "price", "source_path": "pricing.amount"},
+      {"target_field": "currency", "source_path": "pricing.currency"},
+      {"target_field": "weight", "source_path": "dimensions.weight"},
+      {"target_field": "weight_unit", "source_path": "dimensions.unit"},
+      {"target_field": "in_stock", "source_path": "availability.in_stock"},
+      {"target_field": "stock_quantity", "source_path": "availability.qty"},
+      {"target_field": "rating", "source_path": "meta.rating"},
+      {"target_field": "release_date", "source_path": "meta.released"},
+      {"target_field": "tags", "source_path": "meta.labels"},
+      {"target_field": "url", "source_path": "links.web"},
+      {"target_field": "supplier_email", "source_path": "supplier.email"}
+    ]
+  },
+  {
+    "name": "Supplier C (JSONL)",
+    "kind": "file",
+    "description": "JSON Lines in canonical field names (no mapping rules needed). Overwrites duplicates.",
+    "duplicate_policy": "overwrite",
+    "dedupe": {"exact_keys": ["sku"]},
+    "mapping_rules": []
+  },
+  {
+    "name": "Partner API (mock)",
+    "kind": "api",
+    "description": "Paginated, authenticated, rate-limited REST API. GBP prices, weights in ounces. Overwrites duplicates.",
+    "duplicate_policy": "overwrite",
+    "dedupe": {
+      "exact_keys": ["sku"],
+      "fuzzy": {"fields": ["name"], "threshold": 92, "block_on": ["brand"]}
+    },
+    "api_config": {
+      "url": "http://mock-api:8080/v1/products",
+      "method": "GET",
+      "headers": {"X-API-Key": "env:MOCK_API_KEY"},
+      "records_path": "data",
+      "pagination": {"type": "page", "page_param": "page", "size_param": "per_page", "page_size": 25},
+      "rate_limit": {"requests_per_second": 4, "max_retries": 5, "backoff_base_seconds": 1}
+    },
+    "schedule_enabled": false,
+    "schedule_interval_seconds": 3600,
+    "mapping_rules": [
+      {"target_field": "sku", "source_path": "code"},
+      {"target_field": "name", "source_path": "title"},
+      {"target_field": "brand", "source_path": "manufacturer"},
+      {"target_field": "category", "source_path": "kind"},
+      {"target_field": "price", "source_path": "unit_price"},
+      {"target_field": "currency", "source_path": "price_currency"},
+      {"target_field": "weight", "source_path": "weight_oz"},
+      {"target_field": "weight_unit", "default": "oz"},
+      {"target_field": "release_date", "source_path": "added"}
+    ]
+  }
+]

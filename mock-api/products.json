@@ -1,0 +1,502 @@
+[
+ {
+  "code": "GLO-OD-201",
+  "title": "Globex Dry Bag 150",
+  "manufacturer": "Globex",
+  "kind": "outdoors",
+  "unit_price": 109.71,
+  "price_currency": "GBP",
+  "weight_oz": 56.4,
+  "added": "2025-02-24"
+ },
+ {
+  "code": "HOO-OD-202",
+  "title": "Hooli Sleeping Pad 2000",
+  "manufacturer": "Hooli",
+  "kind": "outdoors",
+  "unit_price": 554.32,
+  "price_currency": "GBP",
+  "weight_oz": 51.5,
+  "added": "2021-05-30"
+ },
+ {
+  "code": "NOR-OD-203",
+  "title": "Northwind Trekking Poles 750",
+  "manufacturer": "Northwind",
+  "kind": "outdoors",
+  "unit_price": 300.58,
+  "price_currency": "GBP",
+  "weight_oz": 43.4,
+  "added": "2023-03-14"
+ },
+ {
+  "code": "GLO-OD-204",
+  "title": "Globex Camping Lantern 150",
+  "manufacturer": "Globex",
+  "kind": "outdoors",
+  "unit_price": 72.84,
+  "price_currency": "GBP",
+  "weight_oz": 313.6,
+  "added": "2019-09-03"
+ },
+ {
+  "code": "NOR-TL-205",
+  "title": "Northwind Cordless Drill 750",
+  "manufacturer": "Northwind",
+  "kind": "tools",
+  "unit_price": 654.79,
+  "price_currency": "GBP",
+  "weight_oz": 25.0,
+  "added": "2022-12-11"
+ },
+ {
+  "code": "CON-HM-206",
+  "title": "Contoso Coffee Grinder 300",
+  "manufacturer": "Contoso",
+  "kind": "home",
+  "unit_price": 583.71,
+  "price_currency": "GBP",
+  "weight_oz": 157.7,
+  "added": "2021-07-15"
+ },
+ {
+  "code": "HOO-EL-207",
+  "title": "Hooli Bluetooth Speaker 100",
+  "manufacturer": "Hooli",
+  "kind": "electronics",
+  "unit_price": 496.78,
+  "price_currency": "GBP",
+  "weight_oz": 133.3,
+  "added": "2021-01-13"
+ },
+ {
+  "code": "INI-OD-208",
+  "title": "Initech Camping Lantern 100",
+  "manufacturer": "Initech",
+  "kind": "outdoors",
+  "unit_price": 383.08,
+  "price_currency": "GBP",
+  "weight_oz": 161.6,
+  "added": "2023-02-24"
+ },
+ {
+  "code": "GLO-TL-209",
+  "title": "Globex Socket Set 100",
+  "manufacturer": "Globex",
+  "kind": "tools",
+  "unit_price": 522.96,
+  "price_currency": "GBP",
+  "weight_oz": 24.3,
+  "added": "2023-10-03"
+ },
+ {
+  "code": "HOO-OD-210",
+  "title": "Hooli Dry Bag 300",
+  "manufacturer": "Hooli",
+  "kind": "outdoors",
+  "unit_price": 312.35,
+  "price_currency": "GBP",
+  "weight_oz": 122.4,
+  "added": "2024-11-28"
+ },
+ {
+  "code": "NOR-EL-211",
+  "title": "Northwind Mechanical Keyboard 100",
+  "manufacturer": "Northwind",
+  "kind": "electronics",
+  "unit_price": 210.47,
+  "price_currency": "GBP",
+  "weight_oz": 92.1,
+  "added": "2022-03-31"
+ },
+ {
+  "code": "CON-EL-212",
+  "title": "Contoso Wireless Mouse 1000",
+  "manufacturer": "Contoso",
+  "kind": "electronics",
+  "unit_price": 273.19,
+  "price_currency": "GBP",
+  "weight_oz": 298.8,
+  "added": "2019-10-23"
+ },
+ {
+  "code": "ACM-EL-213",
+  "title": "Acme Webcam HD 2000",
+  "manufacturer": "Acme",
+  "kind": "electronics",
+  "unit_price": 230.9,
+  "price_currency": "GBP",
+  "weight_oz": 183.8,
+  "added": "2022-03-31"
+ },
+ {
+  "code": "STE-OD-214",
+  "title": "Stellar Camping Lantern 200",
+  "manufacturer": "Stellar",
+  "kind": "outdoors",
+  "unit_price": 487.43,
+  "price_currency": "GBP",
+  "weight_oz": 155.6,
+  "added": "2021-09-23"
+ },
+ {
+  "code": "GLO-OD-215",
+  "title": "Globex Sleeping Pad 1000",
+  "manufacturer": "Globex",
+  "kind": "outdoors",
+  "unit_price": 250.08,
+  "price_currency": "GBP",
+  "weight_oz": 143.2,
+  "added": "2020-04-12"
+ },
+ {
+  "code": "STE-HM-216",
+  "title": "Stellar Air Purifier 200",
+  "manufacturer": "Stellar",
+  "kind": "home",
+  "unit_price": 110.26,
+  "price_currency": "GBP",
+  "weight_oz": 86.4,
+  "added": "2020-12-26"
+ },
+ {
+  "code": "CON-TL-217",
+  "title": "Contoso Torque Wrench 150",
+  "manufacturer": "Contoso",
+  "kind": "tools",
+  "unit_price": 448.57,
+  "price_currency": "GBP",
+  "weight_oz": 337.9,
+  "added": "2024-09-09"
+ },
+ {
+  "code": "CON-TL-218",
+  "title": "Contoso Tool Bag 100",
+  "manufacturer": "Contoso",
+  "kind": "tools",
+  "unit_price": 579.55,
+  "price_currency": "GBP",
+  "weight_oz": 35.6,
+  "added": "2025-08-30"
+ },
+ {
+  "code": "ACM-OD-219",
+  "title": "Acme Dry Bag 2000",
+  "manufacturer": "Acme",
+  "kind": "outdoors",
+  "unit_price": 442.6,
+  "price_currency": "GBP",
+  "weight_oz": 214.1,
+  "added": "2020-02-28"
+ },
+ {
+  "code": "INI-EL-220",
+  "title": "Initech Bluetooth Speaker 100",
+  "manufacturer": "Initech",
+  "kind": "electronics",
+  "unit_price": 309.52,
+  "price_currency": "GBP",
+  "weight_oz": 188.0,
+  "added": "2023-01-30"
+ },
+ {
+  "code": "NOR-TL-221",
+  "title": "Northwind Tool Bag 750",
+  "manufacturer": "Northwind",
+  "kind": "tools",
+  "unit_price": 452.76,
+  "price_currency": "GBP",
+  "weight_oz": 143.9,
+  "added": "2023-05-03"
+ },
+ {
+  "code": "INI-TL-222",
+  "title": "Initech Socket Set 750",
+  "manufacturer": "Initech",
+  "kind": "tools",
+  "unit_price": 483.42,
+  "price_currency": "GBP",
+  "weight_oz": 388.4,
+  "added": "2020-06-12"
+ },
+ {
+  "code": "NOR-EL-223",
+  "title": "Northwind USB-C Hub 750",
+  "manufacturer": "Northwind",
+  "kind": "electronics",
+  "unit_price": 487.17,
+  "price_currency": "GBP",
+  "weight_oz": 401.1,
+  "added": "2020-01-18"
+ },
+ {
+  "code": "STE-TL-224",
+  "title": "Stellar Cordless Drill 500",
+  "manufacturer": "Stellar",
+  "kind": "tools",
+  "unit_price": 246.37,
+  "price_currency": "GBP",
+  "weight_oz": 325.2,
+  "added": "2020-09-26"
+ },
+ {
+  "code": "ACM-TL-225",
+  "title": "Acme Cordless Drill 750",
+  "manufacturer": "Acme",
+  "kind": "tools",
+  "unit_price": 270.48,
+  "price_currency": "GBP",
+  "weight_oz": 71.6,
+  "added": "2023-11-28"
+ },
+ {
+  "code": "VAN-OD-226",
+  "title": "Vandelay Water Bottle 2000",
+  "manufacturer": "Vandelay",
+  "kind": "outdoors",
+  "unit_price": 538.76,
+  "price_currency": "GBP",
+  "weight_oz": 191.9,
+  "added": "2024-04-05"
+ },
+ {
+  "code": "CON-TL-227",
+  "title": "Contoso Socket Set 2000",
+  "manufacturer": "Contoso",
+  "kind": "tools",
+  "unit_price": 280.7,
+  "price_currency": "GBP",
+  "weight_oz": 225.0,
+  "added": "2025-10-12"
+ },
+ {
+  "code": "CON-TL-228",
+  "title": "Contoso Cordless Drill 750",
+  "manufacturer": "Contoso",
+  "kind": "tools",
+  "unit_price": 615.06,
+  "price_currency": "GBP",
+  "weight_oz": 360.9,
+  "added": "2022-01-22"
+ },
+ {
+  "code": "GLO-HM-229",
+  "title": "Globex Electric Kettle 300",
+  "manufacturer": "Globex",
+  "kind": "home",
+  "unit_price": 646.85,
+  "price_currency": "GBP",
+  "weight_oz": 177.8,
+  "added": "2021-08-23"
+ },
+ {
+  "code": "VAN-EL-230",
+  "title": "Vandelay USB-C Hub 100",
+  "manufacturer": "Vandelay",
+  "kind": "electronics",
+  "unit_price": 609.11,
+  "price_currency": "GBP",
+  "weight_oz": 276.2,
+  "added": "2019-06-06"
+ },
+ {
+  "code": "CON-OD-231",
+  "title": "Contoso Trekking Poles 2000",
+  "manufacturer": "Contoso",
+  "kind": "outdoors",
+  "unit_price": 17.75,
+  "price_currency": "GBP",
+  "weight_oz": 94.2,
+  "added": "2023-09-30"
+ },
+ {
+  "code": "HOO-TL-232",
+  "title": "Hooli Torque Wrench 150",
+  "manufacturer": "Hooli",
+  "kind": "tools",
+  "unit_price": 307.81,
+  "price_currency": "GBP",
+  "weight_oz": 336.9,
+  "added": "2024-08-09"
+ },
+ {
+  "code": "VAN-EL-233",
+  "title": "Vandelay Noise Cancelling Headphones 200",
+  "manufacturer": "Vandelay",
+  "kind": "electronics",
+  "unit_price": 6.0,
+  "price_currency": "GBP",
+  "weight_oz": 151.7,
+  "added": "2019-12-17"
+ },
+ {
+  "code": "ACM-TL-234",
+  "title": "Acme Cordless Drill 1000",
+  "manufacturer": "Acme",
+  "kind": "tools",
+  "unit_price": 449.4,
+  "price_currency": "GBP",
+  "weight_oz": 415.2,
+  "added": "2023-01-02"
+ },
+ {
+  "code": "GLO-TL-235",
+  "title": "Globex Torque Wrench 750",
+  "manufacturer": "Globex",
+  "kind": "tools",
+  "unit_price": 252.65,
+  "price_currency": "GBP",
+  "weight_oz": 145.7,
+  "added": "2024-05-14"
+ },
+ {
+  "code": "CON-HM-236",
+  "title": "Contoso Desk Lamp 100",
+  "manufacturer": "Contoso",
+  "kind": "home",
+  "unit_price": 36.49,
+  "price_currency": "GBP",
+  "weight_oz": 87.1,
+  "added": "2024-10-12"
+ },
+ {
+  "code": "ACM-OD-237",
+  "title": "Acme Water Bottle 300",
+  "manufacturer": "Acme",
+  "kind": "outdoors",
+  "unit_price": 628.57,
+  "price_currency": "GBP",
+  "weight_oz": 23.6,
+  "added": "2020-05-24"
+ },
+ {
+  "code": "CON-OD-238",
+  "title": "Contoso Dry Bag 1000",
+  "manufacturer": "Contoso",
+  "kind": "outdoors",
+  "unit_price": 363.07,
+  "price_currency": "GBP",
+  "weight_oz": 212.3,
+  "added": "2021-12-28"
+ },
+ {
+  "code": "NOR-OD-239",
+  "title": "Northwind Camping Lantern 200",
+  "manufacturer": "Northwind",
+  "kind": "outdoors",
+  "unit_price": 78.68,
+  "price_currency": "GBP",
+  "weight_oz": 141.1,
+  "added": "2025-10-04"
+ },
+ {
+  "code": "STE-HM-240",
+  "title": "Stellar Electric Kettle 2000",
+  "manufacturer": "Stellar",
+  "kind": "home",
+  "unit_price": 599.0,
+  "price_currency": "GBP",
+  "weight_oz": 151.7,
+  "added": "2019-08-23"
+ },
+ {
+  "code": "INI-OD-241",
+  "title": "Initech Water Bottle 100",
+  "manufacturer": "Initech",
+  "kind": "outdoors",
+  "unit_price": 434.18,
+  "price_currency": "GBP",
+  "weight_oz": 331.6,
+  "added": "2021-08-24"
+ },
+ {
+  "code": "ACM-TL-242",
+  "title": "Acme Tool Bag 200",
+  "manufacturer": "Acme",
+  "kind": "tools",
+  "unit_price": 260.32,
+  "price_currency": "GBP",
+  "weight_oz": 323.8,
+  "added": "2023-02-12"
+ },
+ {
+  "code": "VAN-TL-243",
+  "title": "Vandelay Laser Level 150",
+  "manufacturer": "Vandelay",
+  "kind": "tools",
+  "unit_price": 139.63,
+  "price_currency": "GBP",
+  "weight_oz": 220.8,
+  "added": "2021-12-08"
+ },
+ {
+  "code": "HOO-OD-244",
+  "title": "Hooli Trekking Poles 2000",
+  "manufacturer": "Hooli",
+  "kind": "outdoors",
+  "unit_price": 98.97,
+  "price_currency": "GBP",
+  "weight_oz": 34.6,
+  "added": "2019-12-26"
+ },
+ {
+  "code": "HOO-TL-245",
+  "title": "Hooli Cordless Drill 500",
+  "manufacturer": "Hooli",
+  "kind": "tools",
+  "unit_price": 519.01,
+  "price_currency": "GBP",
+  "weight_oz": 297.4,
+  "added": "2024-09-14"
+ },
+ {
+  "code": "INI-EL-246",
+  "title": "Initech Mechanical Keyboard 300",
+  "manufacturer": "Initech",
+  "kind": "electronics",
+  "unit_price": 259.44,
+  "price_currency": "GBP",
+  "weight_oz": 243.7,
+  "added": "2020-06-15"
+ },
+ {
+  "code": "HOO-EL-247",
+  "title": "Hooli Wireless Mouse 1000",
+  "manufacturer": "Hooli",
+  "kind": "electronics",
+  "unit_price": 293.79,
+  "price_currency": "GBP",
+  "weight_oz": 175.3,
+  "added": "2022-07-22"
+ },
+ {
+  "code": "STE-OD-248",
+  "title": "Stellar Dry Bag 200",
+  "manufacturer": "Stellar",
+  "kind": "outdoors",
+  "unit_price": 702.94,
+  "price_currency": "GBP",
+  "weight_oz": 185.2,
+  "added": "2020-05-23"
+ },
+ {
+  "code": "INI-HM-249",
+  "title": "Initech Air Purifier 200",
+  "manufacturer": "Initech",
+  "kind": "home",
+  "unit_price": 166.88,
+  "price_currency": "GBP",
+  "weight_oz": 401.4,
+  "added": "2019-11-20"
+ },
+ {
+  "code": "HOO-HM-250",
+  "title": "Hooli Storage Bin 200",
+  "manufacturer": "Hooli",
+  "kind": "home",
+  "unit_price": 379.53,
+  "price_currency": "GBP",
+  "weight_oz": 214.5,
+  "added": "2020-09-23"
+ }
+]

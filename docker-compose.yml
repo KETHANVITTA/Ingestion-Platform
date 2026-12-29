@@ -1,0 +1,154 @@
+# One command: docker compose up --build
+# UI -> http://localhost:8080   API docs -> http://localhost:8000/docs   OpenSearch -> http://localhost:9200
+x-backend-env: &backend-env
+  DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-ingest}:${POSTGRES_PASSWORD:-ingest}@postgres:5432/${POSTGRES_DB:-ingest}
+  REDIS_URL: redis://redis:6379/0
+  OPENSEARCH_URL: http://opensearch:9200
+  UPLOAD_DIR: /data/uploads
+  LOG_LEVEL: ${LOG_LEVEL:-INFO}
+  DEFAULT_CHUNK_SIZE: ${DEFAULT_CHUNK_SIZE:-500}
+  JOB_MAX_RETRIES: ${JOB_MAX_RETRIES:-3}
+  FAILURE_MAX_ATTEMPTS: ${FAILURE_MAX_ATTEMPTS:-4}
+  BACKOFF_BASE_SECONDS: ${BACKOFF_BASE_SECONDS:-5}
+  BACKOFF_MAX_SECONDS: ${BACKOFF_MAX_SECONDS:-600}
+  MOCK_API_KEY: ${MOCK_API_KEY:-demo-key}   # read by the worker via "env:MOCK_API_KEY" header references
+
+x-backend: &backend
+  build: ./backend
+  image: ingest-backend:local
+  environment: *backend-env
+  volumes:
+    - uploads:/data/uploads
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-ingest}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-ingest}
+      POSTGRES_DB: ${POSTGRES_DB:-ingest}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-ingest} -d ${POSTGRES_DB:-ingest}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redisdata:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  opensearch:
+    image: opensearchproject/opensearch:2.17.1
+    environment:
+      discovery.type: single-node
+      DISABLE_SECURITY_PLUGIN: "true"          # local demo only: enable TLS + auth for anything shared
+      DISABLE_INSTALL_DEMO_CONFIG: "true"
+      OPENSEARCH_JAVA_OPTS: -Xms512m -Xmx512m
+      bootstrap.memory_lock: "true"
+    ulimits:
+      memlock: { soft: -1, hard: -1 }
+      nofile: { soft: 65536, hard: 65536 }
+    ports: ["9200:9200"]
+    volumes: [osdata:/usr/share/opensearch/data]
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs 'http://localhost:9200/_cluster/health?wait_for_status=yellow&timeout=5s' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 20s
+
+  # One-shot: creates tables and the OpenSearch index, then exits.
+  migrate:
+    <<: *backend
+    command: ["python", "-m", "app.init_db"]
+    depends_on:
+      postgres: { condition: service_healthy }
+      opensearch: { condition: service_healthy }
+    restart: "no"
+
+  api:
+    <<: *backend
+    environment: { <<: *backend-env, SERVICE_NAME: api }
+    ports: ["${API_PORT:-8000}:8000"]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      redis: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+  # Scale with: docker compose up -d --scale worker=3
+  worker:
+    <<: *backend
+    environment: { <<: *backend-env, SERVICE_NAME: worker }
+    command: ["python", "-m", "app.worker_main"]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      redis: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8081/health"]
+      interval: 15s
+      timeout: 3s
+      retries: 10
+      start_period: 15s
+    restart: unless-stopped
+
+  scheduler:
+    <<: *backend
+    environment: { <<: *backend-env, SERVICE_NAME: scheduler }
+    command: ["python", "-m", "app.scheduler_main"]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      redis: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8081/health"]
+      interval: 15s
+      timeout: 3s
+      retries: 10
+      start_period: 15s
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    image: ingest-frontend:local
+    ports: ["${WEB_PORT:-8080}:80"]
+    depends_on:
+      api: { condition: service_healthy }
+
+  mock-api:
+    build: ./mock-api
+    image: ingest-mock-api:local
+    environment:
+      MOCK_API_KEY: ${MOCK_API_KEY:-demo-key}
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8080/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+  # docker compose --profile demo run --rm seed
+  seed:
+    profiles: ["demo"]
+    image: python:3.12-slim
+    working_dir: /repo
+    volumes: ["./scripts:/repo/scripts:ro", "./sample-data:/repo/sample-data:ro"]
+    command: ["python", "scripts/seed_demo.py", "--base-url", "http://api:8000"]
+    depends_on:
+      api: { condition: service_healthy }
+      worker: { condition: service_healthy }
+      mock-api: { condition: service_healthy }
+
+volumes:
+  pgdata:
+  redisdata:
+  osdata:
+  uploads:
