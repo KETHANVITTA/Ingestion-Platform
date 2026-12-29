@@ -97,7 +97,7 @@ def test_upload_validation(client):
     def post(sid, name, data):
         return client.post(f"/api/sources/{sid}/upload", files={"file": (name, io.BytesIO(data), "x/y")})
 
-    assert post(s["id"], "a.xlsx", b"x").status_code == 415
+    assert post(s["id"], "a.xls", b"x").status_code == 415
     assert post(s["id"], "a.csv", b"").status_code == 400
     assert post(uuid.uuid4(), "a.csv", b"x").status_code == 404
     api = make_source(client, name="api", kind="api", api_config={"url": "https://x.test"}, mapping_rules=[])

@@ -6,7 +6,7 @@ import { useToast } from "../components/Toast";
 import { fmtBytes } from "../format";
 import { errorMessage, useAsync } from "../hooks";
 
-const ACCEPT = ".csv,.json,.jsonl,.ndjson";
+const ACCEPT = ".csv,.json,.jsonl,.ndjson,.xlsx";
 
 export default function UploadPage() {
   const sources = useAsync(() => api.sources.list(), []);
@@ -26,9 +26,9 @@ export default function UploadPage() {
   const pick = (f: File | undefined) => {
     setError(null);
     if (!f) return;
-    if (!/\.(csv|json|jsonl|ndjson)$/i.test(f.name)) {
+    if (!/\.(csv|json|jsonl|ndjson|xlsx)$/i.test(f.name)) {
       setFile(null);
-      setError("Only .csv, .json and .jsonl files can be imported.");
+      setError("Only .csv, .xlsx, .json and .jsonl files can be imported.");
       return;
     }
     setFile(f);
@@ -53,7 +53,7 @@ export default function UploadPage() {
       <div className="page-head">
         <div>
           <h1>Upload a file</h1>
-          <p>CSV, JSON (an array of objects) or JSON Lines. Large files are streamed and processed in the background.</p>
+          <p>CSV, Excel (.xlsx), JSON (an array of objects) or JSON Lines. Large files are processed in the background.</p>
         </div>
       </div>
       <ErrorNote message={sources.error} onRetry={sources.reload} />

@@ -149,8 +149,8 @@ describe("UploadPage", () => {
     mockApi({ "/api/sources": [{ id: "s1", name: "A", kind: "file", duplicate_policy: "skip", dedupe: { exact_keys: [], fuzzy: null, merge_prefer: "incoming" }, mapping_rules: [] }] });
     renderAt("/upload", <UploadPage />);
     const input = await screen.findByTestId("file-input");
-    await userEvent.upload(input, new File(["x"], "data.xlsx"), { applyAccept: false });
-    expect(await screen.findByRole("alert")).toHaveTextContent("Only .csv, .json and .jsonl");
+    await userEvent.upload(input, new File(["x"], "data.xls"), { applyAccept: false });
+    expect(await screen.findByRole("alert")).toHaveTextContent("Only .csv, .xlsx, .json and .jsonl");
     expect(screen.getByRole("button", { name: "Upload and process" })).toBeDisabled();
   });
 

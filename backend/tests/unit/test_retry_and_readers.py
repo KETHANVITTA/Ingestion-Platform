@@ -2,10 +2,27 @@ import json
 import random
 
 import pytest
+from openpyxl import Workbook
 
 from app.config import Settings
 from app.pipeline.readers import UnsupportedFormat, chunked, count_records, detect_format, iter_records
 from app.retry import backoff_seconds
+
+
+def test_xlsx_reader_uses_first_worksheet(tmp_path):
+    p = tmp_path / "a.xlsx"
+    workbook = Workbook()
+    sheet = workbook.active
+    sheet.append(["sku", "name", "price"])
+    sheet.append(["A1", "Widget", 12.5])
+    sheet.append(["A2", "Gadget", 19])
+    workbook.save(p)
+
+    assert list(iter_records(p, "xlsx")) == [
+        (1, {"sku": "A1", "name": "Widget", "price": 12.5}),
+        (2, {"sku": "A2", "name": "Gadget", "price": 19}),
+    ]
+    assert count_records(p, "xlsx") == 2
 
 S = Settings(backoff_base_seconds=5, backoff_factor=2, backoff_max_seconds=100, backoff_jitter=0.0)
 
@@ -24,10 +41,13 @@ def test_backoff_jitter_stays_within_bounds():
 # ------------------------------------------------------------------ readers
 def test_detect_format():
     assert (
-        detect_format("a.CSV") == "csv" and detect_format("a.ndjson") == "jsonl" and detect_format("x.json") == "json"
+        detect_format("a.CSV") == "csv"
+        and detect_format("a.ndjson") == "jsonl"
+        and detect_format("x.json") == "json"
+        and detect_format("x.xlsx") == "xlsx"
     )
     with pytest.raises(UnsupportedFormat):
-        detect_format("a.xlsx")
+        detect_format("a.xls")
 
 
 def test_csv_reader_handles_quotes_bom_and_multiline(tmp_path):
